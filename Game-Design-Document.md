@@ -46,6 +46,8 @@ Mastery of basic player control
 
 Springs
 
-### 3 - Factory / Construction
+Music inspiration - [Melancholies of Goddesses](https://www.youtube.com/watch?v=kJgdw1Lhzg4&t=2090s)
+
+### 3 - Factory / Construction (Sunset City?)
 
 Switches
